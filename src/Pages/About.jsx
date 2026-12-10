@@ -233,8 +233,8 @@ APIs, authentication, role-based access and responsive UIs using React, Node.js,
 Seeking an entry-level Full Stack Developer role to build scalable, user-focused products.
             </p>
 
-            {/* NEW ACADEMIC SECTION */}
-            <div
+            {/* /* {/* /* {/* NEW ACADEMIC SECTION */}
+          {/*  <div
               className="mt-4 space-y-4 text-left"
               data-aos="fade-right"
               data-aos-duration="1600"
@@ -249,8 +249,8 @@ Seeking an entry-level Full Stack Developer role to build scalable, user-focused
                     B.Tech in Computer Science and Engineering (Data Science)
                   </p>
                   <p className="text-gray-400 text-sm sm:text-base">
-                    JSS Academy of Technical Education, Noida &bull; Ongoing
-                    &bull; CGPA 7.72/10
+                    JSS Academy of Technical Education, Noida &bull; 2026 Passout
+                    &bull;
                   </p>
                 </div>
 
@@ -260,7 +260,7 @@ Seeking an entry-level Full Stack Developer role to build scalable, user-focused
                   </p>
                   <p className="text-gray-400 text-sm sm:text-base">
                     Jamia Millia Islamia, New Delhi &bull; 2020 - 2023 &bull;
-                    CGPA 7.4/10
+          
                   </p>
                 </div>
 
@@ -275,7 +275,7 @@ Seeking an entry-level Full Stack Developer role to build scalable, user-focused
                 </div>
               </div>
             </div>
-            {/* END ACADEMIC SECTION */}
+            {/* END ACADEMIC SECTION */} */}
 
             <div className="flex flex-col lg:flex-row items-center lg:items-start gap-4 lg:gap-4 lg:px-0 w-full pt-2">
               <a
